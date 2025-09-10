@@ -1,0 +1,10 @@
+@use '../../../shared/styles/variables' as *;
+
+.MainLayout {
+    display: flex;
+}
+
+.MainLayout__content {
+    background: $light-color;
+    flex-grow: 1;
+}

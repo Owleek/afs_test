@@ -3,6 +3,7 @@ export const SEGMENTS = {
     LOGIN: 'login',
     SEARCH: 'search',
     SETTINGS: 'settings',
+    BUSINESS: 'business',
     ORGANIZATIONS: 'organizations',
     CONTRACTORS: 'contractors',
     CLIENTS: 'clients'

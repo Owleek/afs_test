@@ -1,0 +1,52 @@
+@use '../../shared/styles/variables' as *;
+
+.AppSidebar {
+    display: flex;
+    height: 100vh;
+    height: 100dvh;
+
+    position: relative;
+    z-index: 1;
+    box-shadow: 4px 0 16px 0px rgba(0, 0, 0, 0.08);
+}
+
+
+// --> Menu Bar
+.AppSidebar__menuBar {
+    display: flex;
+    flex-direction: column;
+    background-color: $dark-color;
+
+    padding: 20px;
+
+    color: $light-color;
+}
+
+.AppSidebar__menuLink {
+    text-decoration: none;
+    color: $white-color;
+
+    margin: 5px 0;
+}
+// <-- Menu Bar
+
+
+// --> Navigation Bar
+.AppSidebar__navigationBar {
+    width: 300px;
+    padding-top: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: $white-color;
+    
+    color: $dark-color;
+}
+
+.AppSidebar__navigationLink {
+    margin: 5px 0;
+    text-decoration: none;
+    color: $primary-color;
+}
+// <-- Navigation Bar
